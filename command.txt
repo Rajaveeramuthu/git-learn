@@ -1,0 +1,17 @@
+# git clone - clone the code from the github
+# git config --global user.name "your name" - set the git user name
+# git config --global user.email "your email" - set the git user email
+# git config user.name - check the current git user name
+# git config user.email - check the current git user email
+# git status -check the git status
+# git add - stage the changed files 
+# git commit -m "message" - update the changes to the git repository
+# git push - push the code to the github account
+# git pull - pull the code from other baranch to the current branch
+# git checkout -b branch-name - create a new baranch  
+# git branch - show all the branch 
+# git branch -M branchName - change the branch name 
+# git branch -a - list down all the branch  
+# git checkout branchName - switch to new branch
+# git diff branchName - diffrence between main branch and what i mention branchName
+# git merge branchName - merge the two branch 
